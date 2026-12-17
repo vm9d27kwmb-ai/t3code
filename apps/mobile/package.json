@@ -18,7 +18,7 @@
     "showcase": "cross-env APP_VARIANT=production EXPO_PUBLIC_SHOWCASE=1 expo start --dev-client --scheme t3code",
     "screenshots": "node ../../scripts/mobile-showcase.ts",
     "android": "cross-env EXPO_NO_GIT_STATUS=1 expo prebuild --clean --platform android && expo run:android",
-    "android:dev": "cross-env APP_VARIANT=development EXPO_NO_GIT_STATUS=1 expo prebuild --clean --platform android && REACT_NATIVE_PACKAGER_HOSTNAME=localhost expo run:android",
+    "android:dev": "cross-env APP_VARIANT=development EXPO_NO_GIT_STATUS=1 expo prebuild --clean --platform android && cross-env REACT_NATIVE_PACKAGER_HOSTNAME=localhost expo run:android",
     "android:preview": "cross-env APP_VARIANT=preview EXPO_NO_GIT_STATUS=1 expo prebuild --clean --platform android && expo run:android",
     "android:prod": "cross-env APP_VARIANT=production EXPO_NO_GIT_STATUS=1 expo prebuild --clean --platform android && expo run:android",
     "eas:android:dev": "eas build --profile development -p android",
